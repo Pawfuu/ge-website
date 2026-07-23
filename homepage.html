@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>G&E Cleaning Services | Premium Residential & Commercial Cleaning</title>
+  <meta name="description"
+    content="Professional cleaning services for homes and businesses. Reliable, thorough, and affordable cleaning solutions in Toronto and surrounding areas.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+  <script src="web.js" defer></script>
+</head>
+
+<body class="font-sans antialiased text-slate-800 bg-[#FCFEFE]">
+
+<!-- Full-Width White Navbar with Updated Logo & Spacing -->
+<header id="main-header" class="w-full bg-white border-b border-slate-100 sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between">
+    
+    <!-- Left: Updated Logo Format -->
+    <a href="index.html" class="flex flex-col py-4 shrink-0">
+      <span class="text-4xl md:text-[42px] font-extrabold text-[#40918E] tracking-tight leading-none mb-1">G&E</span>
+      <span class="text-[#11233D] text-[9.5px] font-black uppercase tracking-[0.15em]">Cleaning Services</span>
+    </a>
+
+    <!-- Center: Navigation Links with Adjusted Spacing -->
+    <!-- Added space-x-10 for the wider, breathable gap seen in the reference -->
+    <nav class="hidden lg:flex items-center space-x-8 xl:space-x-10 h-full ml-auto mr-12">
+      
+      <a href="index.html" class="relative text-[#11233D] font-bold text-[14px] hover:text-[#40918E] transition-colors py-8 h-full flex items-center group">
+        Home
+        <span class="absolute bottom-0 left-0 w-full h-[3px] bg-[#40918E] rounded-t-sm scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
+      </a>
+      
+      <a href="about.html" class="relative text-[#11233D] font-bold text-[14px] hover:text-[#40918E] transition-colors py-8 h-full flex items-center group">
+        About Us
+        <span class="absolute bottom-0 left-0 w-full h-[3px] bg-[#40918E] rounded-t-sm scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
+      </a>
+
+      <!-- SERVICES MEGA MENU (Hover Trigger) -->
+      <div class="relative group h-full flex items-center">
+        <button class="relative text-[#11233D] font-bold text-[14px] group-hover:text-[#40918E] transition-colors py-8 h-full flex items-center gap-1.5 focus:outline-none">
+          Services
+          <svg class="w-4 h-4 transition-transform duration-300 group-hover:-scale-y-100 text-slate-400 group-hover:text-[#40918E]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"></path>
+          </svg>
+          <span class="absolute bottom-0 left-0 w-full h-[3px] bg-[#40918E] rounded-t-sm scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
+        </button>
+
+        <!-- Mega Menu Dropdown Panel -->
+        <div class="absolute top-[100%] left-1/2 transform -translate-x-1/2 w-[900px] max-w-[90vw] bg-white rounded-2xl shadow-[0_20px_50px_-12px_rgba(0,0,0,0.15)] border border-slate-100 opacity-0 invisible translate-y-4 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-50 overflow-hidden">
+          <div class="p-8 grid grid-cols-4 gap-6">
+            
+            <!-- Column 1: Residential -->
+            <div class="flex flex-col">
+              <div class="flex items-start gap-3 mb-4">
+                <div class="w-10 h-10 rounded-xl bg-teal-50 flex items-center justify-center text-[#40918E] shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 0h6"></path></svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-slate-900 text-[13px] leading-tight">Residential Cleaning</h4>
+                  <p class="text-[11px] text-slate-500 mt-1 leading-snug">Keep your home fresh, clean, and comfortable.</p>
+                </div>
+              </div>
+              <ul class="space-y-2.5 text-[12px] text-slate-600 font-medium mb-5 pl-1 flex-grow">
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Regular Cleaning</a></li>
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Deep Cleaning</a></li>
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Move-in / Move-out</a></li>
+              </ul>
+            </div>
+
+            <!-- Column 2: Commercial -->
+            <div class="flex flex-col border-l border-slate-100 pl-6">
+              <div class="flex items-start gap-3 mb-4">
+                <div class="w-10 h-10 rounded-xl bg-teal-50 flex items-center justify-center text-[#40918E] shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-slate-900 text-[13px] leading-tight">Commercial Cleaning</h4>
+                  <p class="text-[11px] text-slate-500 mt-1 leading-snug">Clean workspaces for a productive environment.</p>
+                </div>
+              </div>
+              <ul class="space-y-2.5 text-[12px] text-slate-600 font-medium mb-5 pl-1 flex-grow">
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Office Cleaning</a></li>
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Retail Cleaning</a></li>
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Industrial Cleaning</a></li>
+              </ul>
+            </div>
+
+            <!-- Column 3: Specialized -->
+            <div class="flex flex-col border-l border-slate-100 pl-6">
+              <div class="flex items-start gap-3 mb-4">
+                <div class="w-10 h-10 rounded-xl bg-teal-50 flex items-center justify-center text-[#40918E] shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-slate-900 text-[13px] leading-tight">Specialized Cleaning</h4>
+                  <p class="text-[11px] text-slate-500 mt-1 leading-snug">Targeted cleaning for every unique need.</p>
+                </div>
+              </div>
+              <ul class="space-y-2.5 text-[12px] text-slate-600 font-medium mb-5 pl-1 flex-grow">
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Carpet Cleaning</a></li>
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Post Construction</a></li>
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Window Cleaning</a></li>
+              </ul>
+            </div>
+
+            <!-- Column 4: Add-on Services -->
+            <div class="flex flex-col border-l border-slate-100 pl-6">
+              <div class="flex items-start gap-3 mb-4">
+                <div class="w-10 h-10 rounded-xl bg-teal-50 flex items-center justify-center text-[#40918E] shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-slate-900 text-[13px] leading-tight">Add-on Services</h4>
+                  <p class="text-[11px] text-slate-500 mt-1 leading-snug">Enhance your clean with our add-ons.</p>
+                </div>
+              </div>
+              <ul class="space-y-2.5 text-[12px] text-slate-600 font-medium mb-5 pl-1 flex-grow">
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Laundry & Folding</a></li>
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Organizing Services</a></li>
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Inside Fridge Cleaning</a></li>
+              </ul>
+            </div>
+
+          </div>
+
+          <!-- Bottom Banner (Inside Dropdown) -->
+          <div class="bg-slate-50 mx-4 mb-4 p-4 rounded-xl flex items-center justify-between border border-slate-100">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-white rounded-lg shadow-sm flex items-center justify-center border border-slate-200 text-[#40918E]">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+              </div>
+              <div>
+                <h4 class="font-bold text-[#11233D] text-[14px]">Not sure what you need?</h4>
+                <p class="text-[12px] text-slate-500 mt-0.5">We'll help you find the perfect cleaning plan.</p>
+              </div>
+            </div>
+            <a href="contact.html" class="bg-[#40918E] text-white px-5 py-2.5 rounded-lg text-[13px] font-bold hover:bg-[#337a77] transition shadow-md flex items-center gap-1.5">
+              Get a Free Consultation
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <a href="reviews.html" class="relative text-[#11233D] font-bold text-[14px] hover:text-[#40918E] transition-colors py-8 h-full flex items-center group">
+        Reviews
+        <span class="absolute bottom-0 left-0 w-full h-[3px] bg-[#40918E] rounded-t-sm scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
+      </a>
+
+      <!-- Highlighted Pricing Link mapping to the image -->
+      <a href="pricing.html" class="relative text-[#11233D] font-bold text-[14px] hover:text-[#40918E] transition-colors py-8 h-full flex items-center group">
+        Pricing
+        <span class="absolute bottom-0 left-0 w-full h-[3px] bg-[#40918E] rounded-t-sm scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
+      </a>
+      
+      <a href="contact.html" class="relative text-[#11233D] font-bold text-[14px] hover:text-[#40918E] transition-colors py-8 h-full flex items-center group">
+        Contact
+        <span class="absolute bottom-0 left-0 w-full h-[3px] bg-[#40918E] rounded-t-sm scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
+      </a>
+    </nav>
+
+    <!-- Right: Call to Action -->
+    <div class="hidden lg:flex items-center shrink-0 py-4">
+      <a href="contact.html" class="bg-[#40918E] text-white px-7 py-3 rounded-lg text-[14px] font-bold hover:bg-[#337a77] transition shadow-sm hover:shadow-md transform hover:-translate-y-0.5">
+        Get a Free Quote
+      </a>
+    </div>
+
+    <!-- Mobile Hamburger Menu Button -->
+    <button id="mobile-menu-btn" class="lg:hidden text-[#11233D] hover:text-[#40918E] p-2 focus:outline-none">
+      <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+      </svg>
+    </button>
+
+  </div>
+</header>
+
+
+<!-- Custom CSS for Floating Animation & Parallax -->
+<style>
+  .star-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0) scale(1); opacity: 0.8; }
+    50% { transform: translateY(-20px) scale(1.15); opacity: 1; }
+  }
+  .parallax-layer {
+    transition: transform 0.15s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+</style>
+
+<!-- SVG Clip Path Definition for the Fluid S-Curve (Shifted Left) -->
+<svg width="0" height="0" class="absolute pointer-events-none">
+  <defs>
+    <clipPath id="fluid-s-curve" clipPathUnits="objectBoundingBox">
+      <!-- Adjusted values: L0.42 (top left shift), C0.65 0.20 (middle curves), 0.50 (bottom left shift) -->
+      <path d="M0,0 L0.42,0 C0.65,0.35 0.20,0.75 0.50,1 L0,1 Z"></path>
+    </clipPath>
+  </defs>
+</svg>
+
+<!-- HERO SECTION -->
+<section id="hero-section" class="relative w-full h-[600px] lg:h-[750px] flex items-center overflow-hidden bg-white cursor-crosshair">
+  
+  <!-- 1. Background Image Container (Parallax Layer) -->
+  <!-- Removed heavy zoom. Kept scale-[1.02] so parallax panning doesn't reveal white edges -->
+  <div id="layer-bg" class="absolute inset-0 w-full h-full z-0 parallax-layer scale-[1.02] origin-center">
+    <img src="./Images/hero_spark.png" alt="Clean Living Room" class="w-full h-full object-cover object-center lg:object-right">
+    
+    <!-- Transparent Green/Teal Gradient Overlay -->
+    <div class="absolute inset-0 bg-gradient-to-r from-transparent via-[#40918E]/20 to-[#40918E]/60 mix-blend-multiply pointer-events-none"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-[#40918E]/30 to-transparent mix-blend-multiply pointer-events-none"></div>
+  </div>
+
+  <!-- 2. Solid White S-Curve Background (Desktop) -->
+  <div class="hidden lg:block absolute inset-0 bg-white z-10 pointer-events-none drop-shadow-[0_0_15px_rgba(0,0,0,0.05)]" style="clip-path: url(#fluid-s-curve);"></div>
+
+  
+  <!-- Mobile Fallback Gradient -->
+  <div class="lg:hidden absolute inset-0 bg-gradient-to-r from-white via-white/95 to-white/30 z-10 pointer-events-none"></div>
+
+  <!-- 3A. White Stars Layer (Visible over the image, invisible over white background) -->
+  <div id="layer-stars-white" class="absolute inset-0 z-20 pointer-events-none parallax-layer text-white">
+    <!-- Star 1 (Shifted left to match new curve) -->
+    <!-- <svg class="absolute top-[25%] left-[35%] w-10 h-10 star-float drop-shadow-md" style="animation-delay: 0s;" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C12 0 13.5 9.5 24 12C13.5 14.5 12 24 12 24C12 24 10.5 14.5 0 12C10.5 9.5 12 0 12 0Z"/></svg> -->
+    <!-- Star 2 (Shifted left) -->
+    <svg class="absolute top-[70%] left-[45%] w-6 h-6 star-float drop-shadow-md" style="animation-delay: 1.5s;" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C12 0 13.5 9.5 24 12C13.5 14.5 12 24 12 24C12 24 10.5 14.5 0 12C10.5 9.5 12 0 12 0Z"/></svg>
+    <!-- Star 3 -->
+    <svg class="absolute top-[20%] right-[20%] w-16 h-16 star-float drop-shadow-lg" style="animation-delay: 0.8s;" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C12 0 13.5 9.5 24 12C13.5 14.5 12 24 12 24C12 24 10.5 14.5 0 12C10.5 9.5 12 0 12 0Z"/></svg>
+    <!-- Star 4 -->
+    <svg class="absolute bottom-[25%] right-[35%] w-8 h-8 star-float drop-shadow-md" style="animation-delay: 2.2s;" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C12 0 13.5 9.5 24 12C13.5 14.5 12 24 12 24C12 24 10.5 14.5 0 12C10.5 9.5 12 0 12 0Z"/></svg>
+  </div>
+
+  <!-- 3B. Teal Stars Layer (Clipped perfectly to the White S-Curve) -->
+  <div class="hidden lg:block absolute inset-0 z-20 pointer-events-none" style="clip-path: url(#fluid-s-curve);">
+    <div id="layer-stars-teal" class="absolute inset-0 parallax-layer text-[#40918E]">
+      <!-- <svg class="absolute top-[25%] left-[35%] w-10 h-10 star-float drop-shadow-sm" style="animation-delay: 0s;" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C12 0 13.5 9.5 24 12C13.5 14.5 12 24 12 24C12 24 10.5 14.5 0 12C10.5 9.5 12 0 12 0Z"/></svg> -->
+      <svg class="absolute top-[70%] left-[45%] w-6 h-6 star-float drop-shadow-sm" style="animation-delay: 1.5s;" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C12 0 13.5 9.5 24 12C13.5 14.5 12 24 12 24C12 24 10.5 14.5 0 12C10.5 9.5 12 0 12 0Z"/></svg>
+      <svg class="absolute top-[20%] right-[20%] w-16 h-16 star-float drop-shadow-sm" style="animation-delay: 0.8s;" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C12 0 13.5 9.5 24 12C13.5 14.5 12 24 12 24C12 24 10.5 14.5 0 12C10.5 9.5 12 0 12 0Z"/></svg>
+      <svg class="absolute bottom-[25%] right-[35%] w-8 h-8 star-float drop-shadow-sm" style="animation-delay: 2.2s;" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C12 0 13.5 9.5 24 12C13.5 14.5 12 24 12 24C12 24 10.5 14.5 0 12C10.5 9.5 12 0 12 0Z"/></svg>
+    </div>
+  </div>
+
+  <!-- 4. Text Content (Parallax Layer) -->
+  <div class="relative z-30 w-full max-w-7xl mx-auto px-6 md:px-12 flex items-center h-full pointer-events-none">
+    <div id="layer-content" class="w-full lg:w-[45%] flex flex-col items-start parallax-layer pointer-events-auto mt-10 lg:mt-0">
+      
+      <!-- Main Typography with Title Stars -->
+      <h1 class="text-5xl lg:text-[72px] font-extrabold text-[#11233D] leading-[1.05] tracking-tight mb-5 relative">
+        We Clean.<br>
+        <span class="text-[#40918E] relative inline-block">
+          You Relax.
+          
+          <div class="absolute -right-16 -top-2 w-14 h-14">
+            <svg class="absolute top-0 right-0 w-8 h-8 text-[#40918E] animate-pulse drop-shadow-sm" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C12 0 13.5 9.5 24 12C13.5 14.5 12 24 12 24C12 24 10.5 14.5 0 12C10.5 9.5 12 0 12 0Z"/></svg>
+            <svg class="absolute bottom-0 left-2 w-5 h-5 text-[#40918E] animate-pulse drop-shadow-sm" style="animation-delay: 0.5s;" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C12 0 13.5 9.5 24 12C13.5 14.5 12 24 12 24C12 24 10.5 14.5 0 12C10.5 9.5 12 0 12 0Z"/></svg>
+            <svg class="absolute top-[45%] left-[90%] w-4 h-4 text-[#40918E] animate-pulse drop-shadow-sm" style="animation-delay: 1s;" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C12 0 13.5 9.5 24 12C13.5 14.5 12 24 12 24C12 24 10.5 14.5 0 12C10.5 9.5 12 0 12 0Z"/></svg>
+          </div>
+        </span>
+      </h1>
+
+      <p class="mt-2 text-[17px] text-slate-600 font-semibold leading-relaxed max-w-[340px]">
+        Professional cleaning services<br>
+        for homes and businesses.<br>
+        Reliable. Thorough. Affordable.
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="mt-10 flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+        <a href="contact.html" class="bg-[#40918E] hover:bg-[#337a77] text-white font-bold py-3.5 px-8 rounded-lg shadow-lg shadow-[#40918E]/30 transition-all transform hover:-translate-y-0.5 text-center text-[15px]">
+          Get a Free Quote
+        </a>
+        <a href="#services" class="bg-white border border-slate-200 hover:border-[#40918E] text-[#11233D] font-bold py-3.5 px-8 rounded-lg transition-colors flex items-center justify-center gap-2 text-center group text-[15px] shadow-sm">
+          Our Services 
+          <svg class="w-4 h-4 text-[#40918E] transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Updated Parallax Mouse Tracking Script (Less aggressive zoom) -->
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const hero = document.getElementById('hero-section');
+    const bgLayer = document.getElementById('layer-bg');
+    const starsWhite = document.getElementById('layer-stars-white');
+    const starsTeal = document.getElementById('layer-stars-teal');
+    const contentLayer = document.getElementById('layer-content');
+
+    // Only apply hover effect on desktop/larger screens
+    if (window.innerWidth > 1024) {
+      hero.addEventListener('mousemove', (e) => {
+        const xPos = (window.innerWidth / 2 - e.pageX);
+        const yPos = (window.innerHeight / 2 - e.pageY);
+
+        // Scale updated to 1.02 to match the new HTML class (prevents deep zooming)
+        bgLayer.style.transform = `translate(${xPos * 0.015}px, ${yPos * 0.015}px) scale(1.02)`;
+        
+        const starTransform = `translate(${xPos * -0.05}px, ${yPos * -0.05}px)`;
+        starsWhite.style.transform = starTransform;
+        if(starsTeal) starsTeal.style.transform = starTransform;
+        
+        contentLayer.style.transform = `translate(${xPos * -0.02}px, ${yPos * -0.02}px)`;
+      });
+
+      // Reset positions when mouse leaves the section
+      hero.addEventListener('mouseleave', () => {
+        bgLayer.style.transform = 'translate(0px, 0px) scale(1.02)';
+        starsWhite.style.transform = 'translate(0px, 0px)';
+        if(starsTeal) starsTeal.style.transform = 'translate(0px, 0px)';
+        contentLayer.style.transform = 'translate(0px, 0px)';
+      });
+    }
+  });
+</script>
+
+<!-- Parallax Mouse Tracking Script -->
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const hero = document.getElementById('hero-section');
+    const bgLayer = document.getElementById('layer-bg');
+    const starsWhite = document.getElementById('layer-stars-white');
+    const starsTeal = document.getElementById('layer-stars-teal');
+    const contentLayer = document.getElementById('layer-content');
+
+    // Only apply hover effect on desktop/larger screens
+    if (window.innerWidth > 1024) {
+      hero.addEventListener('mousemove', (e) => {
+        // Calculate mouse position relative to the center of the screen
+        const xPos = (window.innerWidth / 2 - e.pageX);
+        const yPos = (window.innerHeight / 2 - e.pageY);
+
+        // Background moves slightly opposite
+        bgLayer.style.transform = `translate(${xPos * 0.015}px, ${yPos * 0.015}px) scale(1.1)`;
+        
+        // Stars move much faster to appear "in front" (Both layers perfectly synced)
+        const starTransform = `translate(${xPos * -0.05}px, ${yPos * -0.05}px)`;
+        starsWhite.style.transform = starTransform;
+        if(starsTeal) starsTeal.style.transform = starTransform;
+        
+        // Text content moves slightly to pop off the white background
+        contentLayer.style.transform = `translate(${xPos * -0.02}px, ${yPos * -0.02}px)`;
+      });
+
+      // Reset positions when mouse leaves the section
+      hero.addEventListener('mouseleave', () => {
+        bgLayer.style.transform = 'translate(0px, 0px) scale(1.1)';
+        starsWhite.style.transform = 'translate(0px, 0px)';
+        if(starsTeal) starsTeal.style.transform = 'translate(0px, 0px)';
+        contentLayer.style.transform = 'translate(0px, 0px)';
+      });
+    }
+  });
+</script>
+
+<!-- Parallax Mouse Tracking Script -->
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const hero = document.getElementById('hero-section');
+    const bgLayer = document.getElementById('layer-bg');
+    const starsLayer = document.getElementById('layer-stars');
+    const contentLayer = document.getElementById('layer-content');
+
+    // Only apply hover effect on desktop/larger screens
+    if (window.innerWidth > 1024) {
+      hero.addEventListener('mousemove', (e) => {
+        // Calculate mouse position relative to the center of the screen
+        const xPos = (window.innerWidth / 2 - e.pageX);
+        const yPos = (window.innerHeight / 2 - e.pageY);
+
+        // Apply distinct translation values to create 3D depth
+        // Background moves slightly opposite
+        bgLayer.style.transform = `translate(${xPos * 0.02}px, ${yPos * 0.02}px) scale(1.05)`;
+        
+        // Stars move much faster to appear "in front"
+        starsLayer.style.transform = `translate(${xPos * -0.06}px, ${yPos * -0.06}px)`;
+        
+        // Text content moves slightly to pop off the white background
+        contentLayer.style.transform = `translate(${xPos * -0.02}px, ${yPos * -0.02}px)`;
+      });
+
+      // Reset positions when mouse leaves the section
+      hero.addEventListener('mouseleave', () => {
+        bgLayer.style.transform = 'translate(0px, 0px) scale(1.05)';
+        starsLayer.style.transform = 'translate(0px, 0px)';
+        contentLayer.style.transform = 'translate(0px, 0px)';
+      });
+    }
+  });
+</script>
+
+<!-- TRUST BAR SECTION -->
+<section class="w-full relative z-40 px-6 md:px-12 -mt-10 lg:-mt-12 mb-16">
+  <div class="max-w-7xl mx-auto bg-white rounded-3xl shadow-[0_15px_40px_-10px_rgba(0,0,0,0.08)] border border-slate-100 p-6 md:p-8 flex flex-col md:flex-row flex-wrap items-start md:items-center justify-between gap-8 lg:gap-4">
+    
+    <!-- Feature 1: Quick Response -->
+    <div class="flex items-center gap-4 w-full md:w-auto">
+      <div class="w-12 h-12 rounded-full bg-[#F4F9F9] border border-teal-50 flex items-center justify-center shrink-0 text-[#40918E]">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+        </svg>
+      </div>
+      <div>
+        <h4 class="font-extrabold text-[#11233D] text-[15px]">Quick Response</h4>
+        <p class="text-[12px] text-slate-500 font-medium mt-0.5">We reply within 24 hours</p>
+      </div>
+    </div>
+
+    <!-- Divider (Hidden on mobile, visible on large screens) -->
+    <div class="hidden lg:block w-px h-10 bg-slate-100"></div>
+
+    <!-- Feature 2: Free Quotes -->
+    <div class="flex items-center gap-4 w-full md:w-auto">
+      <div class="w-12 h-12 rounded-full bg-[#F4F9F9] border border-teal-50 flex items-center justify-center shrink-0 text-[#40918E]">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+        </svg>
+      </div>
+      <div>
+        <h4 class="font-extrabold text-[#11233D] text-[15px]">Free Quotes</h4>
+        <p class="text-[12px] text-slate-500 font-medium mt-0.5">No obligation, honest pricing</p>
+      </div>
+    </div>
+
+    <!-- Divider -->
+    <div class="hidden lg:block w-px h-10 bg-slate-100"></div>
+
+    <!-- Feature 3: Friendly Support -->
+    <div class="flex items-center gap-4 w-full md:w-auto">
+      <div class="w-12 h-12 rounded-full bg-[#F4F9F9] border border-teal-50 flex items-center justify-center shrink-0 text-[#40918E]">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+        </svg>
+      </div>
+      <div>
+        <h4 class="font-extrabold text-[#11233D] text-[15px]">Friendly Support</h4>
+        <p class="text-[12px] text-slate-500 font-medium mt-0.5">We're here to help anytime</p>
+      </div>
+    </div>
+
+    <!-- Divider -->
+    <div class="hidden lg:block w-px h-10 bg-slate-100"></div>
+
+    <!-- Feature 4: 100% Satisfaction -->
+    <div class="flex items-center gap-4 w-full md:w-auto">
+      <div class="w-12 h-12 rounded-full bg-[#F4F9F9] border border-teal-50 flex items-center justify-center shrink-0 text-[#40918E]">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+        </svg>
+      </div>
+      <div>
+        <h4 class="font-extrabold text-[#11233D] text-[15px]">100% Satisfaction</h4>
+        <p class="text-[12px] text-slate-500 font-medium mt-0.5">Your happiness is our priority</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+  <!-- WHAT WE DO SECTION -->
+  <section id="services" class="py-20 px-4 sm:px-8 bg-white relative">
+    <div class="max-w-7xl mx-auto">
+
+      <!-- Section Header with Line Art Accent -->
+      <div class="text-center max-w-2xl mx-auto space-y-3 mb-16 relative">
+        <span class="text-xs font-extrabold tracking-widest text-teal-600 uppercase">What We Do</span>
+        <h2
+          class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight flex items-center justify-center gap-2">
+          Cleaning Solutions Made for You
+          <!-- Teal Line Art Sparkle Leaf -->
+          <svg class="w-8 h-8 text-teal-500 doodle-sparkle inline-block" fill="none" stroke="currentColor"
+            viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
+              d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z">
+            </path>
+          </svg>
+        </h2>
+        <p class="text-slate-600 text-sm font-medium">From daily maintenance to heavy-duty deep cleans, we tailor our
+          service to meet your needs.</p>
+      </div>
+
+      <!-- 4 Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <!-- Card 1: Residential -->
+        <div class="p-6 rounded-3xl bg-teal-50/30 border border-teal-100 hover-card-teal flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="w-12 h-12 rounded-2xl bg-teal-100/80 text-teal-700 flex items-center justify-center">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6">
+                </path>
+              </svg>
+            </div>
+            <h3 class="text-lg font-extrabold text-slate-900">Residential Cleaning</h3>
+            <p class="text-xs text-slate-600 font-medium leading-relaxed">Regular, deep, and spring cleaning for a
+              spotless home environment.</p>
+          </div>
+          <a href="pricing.html"
+            class="mt-6 text-xs font-bold text-teal-700 hover:text-teal-900 inline-flex items-center gap-1 group">
+            Learn More <span class="group-hover:translate-x-1 transition-transform">→</span>
+          </a>
+        </div>
+
+        <!-- Card 2: Commercial -->
+        <div class="p-6 rounded-3xl bg-teal-50/30 border border-teal-100 hover-card-teal flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="w-12 h-12 rounded-2xl bg-teal-100/80 text-teal-700 flex items-center justify-center">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4">
+                </path>
+              </svg>
+            </div>
+            <h3 class="text-lg font-extrabold text-slate-900">Commercial Cleaning</h3>
+            <p class="text-xs text-slate-600 font-medium leading-relaxed">Customized cleaning solutions for offices,
+              retail, and commercial spaces.</p>
+          </div>
+          <a href="pricing.html"
+            class="mt-6 text-xs font-bold text-teal-700 hover:text-teal-900 inline-flex items-center gap-1 group">
+            Learn More <span class="group-hover:translate-x-1 transition-transform">→</span>
+          </a>
+        </div>
+
+        <!-- Card 3: Deep Cleaning -->
+        <div class="p-6 rounded-3xl bg-teal-50/30 border border-teal-100 hover-card-teal flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="w-12 h-12 rounded-2xl bg-teal-100/80 text-teal-700 flex items-center justify-center">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z">
+                </path>
+              </svg>
+            </div>
+            <h3 class="text-lg font-extrabold text-slate-900">Deep Cleaning</h3>
+            <p class="text-xs text-slate-600 font-medium leading-relaxed">Thorough cleaning for a healthier and fresher
+              home environment.</p>
+          </div>
+          <a href="pricing.html"
+            class="mt-6 text-xs font-bold text-teal-700 hover:text-teal-900 inline-flex items-center gap-1 group">
+            Learn More <span class="group-hover:translate-x-1 transition-transform">→</span>
+          </a>
+        </div>
+
+        <!-- Card 4: Move-In / Out -->
+        <div class="p-6 rounded-3xl bg-teal-50/30 border border-teal-100 hover-card-teal flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="w-12 h-12 rounded-2xl bg-teal-100/80 text-teal-700 flex items-center justify-center">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path>
+              </svg>
+            </div>
+            <h3 class="text-lg font-extrabold text-slate-900">Move-In / Out Cleaning</h3>
+            <p class="text-xs text-slate-600 font-medium leading-relaxed">Perfect cleaning for a smooth and stress-free
+              move.</p>
+          </div>
+          <a href="pricing.html"
+            class="mt-6 text-xs font-bold text-teal-700 hover:text-teal-900 inline-flex items-center gap-1 group">
+            Learn More <span class="group-hover:translate-x-1 transition-transform">→</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+<!-- WHY CHOOSE US SECTION -->
+<section id="why" class="w-full py-16 bg-white relative">
+  <div class="max-w-7xl mx-auto px-6 md:px-12">
+    
+    <!-- SVG Clip Path Definition for the Image Arc -->
+    <svg width="0" height="0" class="absolute pointer-events-none">
+      <defs>
+        <clipPath id="image-arc" clipPathUnits="objectBoundingBox">
+          <!-- Starts top-left, lines to 75% width top, bezier curve bowing out to 110% width in the middle, returning to 75% at bottom, lines to bottom-left -->
+          <path d="M0,0 L0.75,0 Q1.1,0.5 0.75,1 L0,1 Z"></path>
+        </clipPath>
+      </defs>
+    </svg>
+
+    <!-- Main Card Container -->
+    <div class="w-full bg-gradient-to-r from-[#EAF4F4] to-[#F1F8F8] rounded-[2.5rem] flex flex-col md:flex-row overflow-hidden relative shadow-sm border border-slate-50">
+      
+      <!-- Left: Shaped Image -->
+      <div class="w-full md:w-[45%] lg:w-[42%] h-[350px] md:h-auto shrink-0 relative" style="clip-path: url(#image-arc);">
+        <!-- Replace src with your actual professional cleaner image -->
+        <img src="/Images/professional_cleaner.png" alt="Professional Cleaner" class="w-full h-full object-cover object-center">
+      </div>
+
+      <!-- Right: Text Content & Checklist -->
+      <div class="w-full md:w-[55%] lg:w-[58%] p-10 md:p-12 lg:py-16 lg:pr-20 lg:pl-10 flex flex-col justify-center relative z-10">
+        
+        <!-- Decorative Sparkles (Top Right) -->
+        <div class="absolute top-10 right-10 text-[#40918E] opacity-60 hidden md:block">
+          <svg class="w-5 h-5 absolute top-0 right-0 animate-pulse" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0L13.5 9.5L24 12L13.5 14.5L12 24L10.5 14.5L0 12L10.5 9.5L12 0Z"/></svg>
+          <svg class="w-3 h-3 absolute top-6 right-6 animate-pulse" style="animation-delay: 1s;" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0L13.5 9.5L24 12L13.5 14.5L12 24L10.5 14.5L0 12L10.5 9.5L12 0Z"/></svg>
+          <svg class="w-3 h-3 absolute top-2 right-10 animate-pulse" style="animation-delay: 0.5s;" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0L13.5 9.5L24 12L13.5 14.5L12 24L10.5 14.5L0 12L10.5 9.5L12 0Z"/></svg>
+        </div>
+
+        <!-- Decorative Hand-Drawn Heart (Bottom Right) -->
+    
+
+        <!-- Headers -->
+        <span class="text-[#40918E] font-extrabold tracking-widest text-[11px] uppercase mb-3">Why Choose G&E?</span>
+        <h2 class="text-3xl lg:text-[40px] font-black text-[#11233D] leading-[1.15] mb-8 tracking-tight">
+          More Than Just Cleaning<br>We Care.
+        </h2>
+        
+        <!-- Checklist -->
+        <ul class="space-y-3.5 mb-10">
+          <li class="flex items-center gap-3">
+            <svg class="w-5 h-5 text-[#40918E] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+            <span class="text-[14px] font-bold text-slate-700">Trained & Background-Checked Staff</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <svg class="w-5 h-5 text-[#40918E] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+            <span class="text-[14px] font-bold text-slate-700">Eco-friendly Cleaning Products</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <svg class="w-5 h-5 text-[#40918E] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+            <span class="text-[14px] font-bold text-slate-700">100% Satisfaction Guarantee</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <svg class="w-5 h-5 text-[#40918E] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+            <span class="text-[14px] font-bold text-slate-700">Flexible Scheduling</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <svg class="w-5 h-5 text-[#40918E] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+            <span class="text-[14px] font-bold text-slate-700">Transparent & Affordable Pricing</span>
+          </li>
+        </ul>
+
+        <!-- Action Button -->
+        <div>
+          <a href="about.html" class="bg-[#40918E] text-white px-7 py-3 rounded-xl text-[14px] font-bold hover:bg-[#337a77] transition shadow-md shadow-[#40918E]/20 inline-block transform hover:-translate-y-0.5">
+            Learn More About Us
+          </a>
+        </div>
+
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+ <!-- CONNECTED CTA & FOOTER BLOCK -->
+<div class="w-full mt-20">
+  
+  <!-- CTA Section -->
+  <section class="w-full bg-[#40918E] relative pt-12 pb-12 px-6 md:px-12 rounded-t-[2.5rem] lg:rounded-t-[3rem] z-10 overflow-hidden flex items-center justify-center">
+    <div class="max-w-7xl mx-auto w-full flex flex-col lg:flex-row items-center justify-between relative z-10">
+      
+      <!-- Left: Bucket Illustration -->
+      <!-- The absolute positioning keeps it flush with the bottom edge of this section -->
+      <div class="hidden md:block absolute bottom-0 left-0 lg:left-10 z-0">
+        <!-- REPLACE the src with your actual bucket image path -->
+        <img src="https://via.placeholder.com/250x200?text=Bucket+Image+Here" alt="Cleaning Supplies Bucket" class="h-32 lg:h-44 w-auto object-contain object-bottom">
+      </div>
+
+      <!-- Center: Text Content -->
+      <div class="relative z-10 w-full lg:w-1/2 md:pl-[280px] lg:pl-[320px] text-center md:text-left mb-8 lg:mb-0">
+        <h3 class="text-4xl md:text-3xl font-extrabold text-white mb-3 tracking-tight">Ready for a Cleaner Space?</h3>
+        <p class="text-white/90 text-[15px] font-medium leading-relaxed">Book your cleaning service today and<br class="hidden md:block"> enjoy a fresher, healthier environment.</p>
+      </div>
+
+      <!-- Right: Action Button & Doodle -->
+      <div class="relative z-10 shrink-0 flex items-center justify-center">
+        <a href="contact.html" class="bg-white text-[#40918E] font-bold text-[15px] px-8 py-3.5 rounded-lg shadow-lg hover:bg-slate-50 transition-colors flex items-center gap-2">
+          Get a Free Quote <span class="text-xl leading-none">→</span>
+        </a>
+        
+        <!-- Hand-Drawn Heart Arrow SVG -->
+        <!-- <svg class="absolute -right-20 top-1/2 transform -translate-y-1/2 w-16 h-16 text-white hidden xl:block" fill="none" stroke="currentColor" viewBox="0 0 100 100"> -->
+          <!-- Heart shape and curling arrow -->
+          <!-- <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M30,70 C50,90 80,60 70,30 C60,0 20,20 30,50 C35,65 20,80 10,75 L20,90 L5,90"></path> -->
+        <!-- </svg> -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER Section -->
+  <!-- Connected directly beneath with a darker teal background -->
+  <footer class="w-full bg-[#265C5A] text-white pt-12 pb-8 px-6 md:px-12 relative z-0">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-6">
+
+      <!-- Col 1: Brand & Socials -->
+      <div class="flex flex-col">
+        <div class="mb-4">
+          <span class="text-[38px] font-black text-white tracking-tight leading-none block">G&E</span>
+          <span class="text-[9px] font-bold uppercase tracking-[0.2em] text-white/80 block mt-1">Cleaning Services</span>
+        </div>
+        <p class="text-[13px] text-white/80 font-medium leading-relaxed mb-6">
+          Clean spaces.<br>Better life.
+        </p>
+        <div class="flex space-x-3">
+          <!-- Facebook Icon -->
+          <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-white/20 transition">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18.77 7.46H14.5v-1.9c0-.9.6-1.1 1-1.1h3V.5h-4.33C10.24.5 9.5 3.44 9.5 5.32v2.15h-3v4h3v12h5v-12h3.85l.42-4z"/></svg>
+          </a>
+          <!-- Instagram Icon -->
+          <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-white/20 transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+          </a>
+          <!-- TikTok Icon -->
+          <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-white/20 transition">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19.321 5.562a5.122 5.122 0 01-3.593-1.42 5.183 5.183 0 01-1.503-3.642h-3.486v13.68c0 1.954-1.583 3.537-3.537 3.537S3.666 16.134 3.666 14.18s1.583-3.537 3.537-3.537c.365 0 .717.056 1.05.158V7.472a6.945 6.945 0 00-1.05-.08C3.393 7.392.25 10.536.25 14.339s3.143 6.947 6.946 6.947 6.946-3.144 6.946-6.947V8.718a8.683 8.683 0 005.179 1.696v-3.43a5.045 5.045 0 01-1.422-1.422z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Col 2: Quick Links -->
+      <div>
+        <h4 class="text-[15px] font-bold text-white mb-5">Quick Links</h4>
+        <ul class="space-y-3 text-[13px] text-white/80 font-medium">
+          <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+          <li><a href="about.html" class="hover:text-white transition">About Us</a></li>
+          <li><a href="#services" class="hover:text-white transition">Services</a></li>
+          <li><a href="reviews.html" class="hover:text-white transition">Reviews</a></li>
+          <li><a href="blog.html" class="hover:text-white transition">Blog</a></li>
+          <li><a href="contact.html" class="hover:text-white transition">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Our Services -->
+      <div>
+        <h4 class="text-[15px] font-bold text-white mb-5">Our Services</h4>
+        <ul class="space-y-3 text-[13px] text-white/80 font-medium">
+          <li><a href="#services" class="hover:text-white transition">Residential Cleaning</a></li>
+          <li><a href="#services" class="hover:text-white transition">Commercial Cleaning</a></li>
+          <li><a href="#services" class="hover:text-white transition">Deep Cleaning</a></li>
+          <li><a href="#services" class="hover:text-white transition">Move-in / Move-out Cleaning</a></li>
+          <li><a href="#services" class="hover:text-white transition">Carpet Cleaning</a></li>
+          <li><a href="#services" class="hover:text-white transition">Post Construction Cleaning</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Contact Us -->
+      <div>
+        <h4 class="text-[15px] font-bold text-white mb-5">Contact Us</h4>
+        <ul class="space-y-4 text-[13px] text-white/80 font-medium">
+          <!-- Phone -->
+          <li class="flex items-center gap-3">
+            <div class="w-5 h-5 rounded-full border border-white/30 flex items-center justify-center shrink-0">
+              <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+            </div>
+            (647) 671-3131
+          </li>
+          <!-- Email -->
+          <li class="flex items-center gap-3">
+            <div class="w-5 h-5 rounded-full border border-white/30 flex items-center justify-center shrink-0">
+              <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+            </div>
+            info@gecleaningservices.ca
+          </li>
+          <!-- Location -->
+          <li class="flex items-center gap-3">
+            <div class="w-5 h-5 rounded-full border border-white/30 flex items-center justify-center shrink-0">
+              <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.243-4.243a8 8 0 1111.314 0z"></path></svg>
+            </div>
+            Toronto, ON, Canada
+          </li>
+          <!-- Hours -->
+          <li class="flex items-center gap-3">
+            <div class="w-5 h-5 rounded-full border border-white/30 flex items-center justify-center shrink-0">
+              <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            </div>
+            Mon - Sat: 8:00 AM - 7:00 PM
+          </li>
+          <!-- Sunday -->
+          <li class="flex items-center gap-3">
+            <div class="w-5 h-5 rounded-full border border-white/30 flex items-center justify-center shrink-0">
+              <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            </div>
+            Sunday: Closed
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+</div>
+
+</body>
+
+</html>

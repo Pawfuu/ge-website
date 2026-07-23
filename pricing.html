@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing That's Fair & Clear | G&E Cleaning Services</title>
+    <meta name="description" content="Transparent pricing with no hidden fees for residential and commercial cleaning in Toronto. Book your clean today.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="web.js" defer></script>
+</head>
+<body class="font-sans antialiased text-slate-800 bg-[#FCFEFE]">
+
+<!-- Floating Header / Navbar -->
+<header id="main-header" class="w-full fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4 px-4 sm:px-8">
+  <div class="max-w-7xl mx-auto flex items-center justify-between">
+    
+    <!-- Logo & Brand Name -->
+    <a href="index.html" class="flex items-center space-x-3 group">
+      <div class="flex flex-col">
+        <span class="text-2xl font-black tracking-tight text-teal-800 flex items-center gap-1 font-serif">
+          G&E
+          <span class="inline-block text-teal-600 text-xs font-sans uppercase font-bold tracking-widest bg-teal-50 px-2 py-0.5 rounded-md border border-teal-200">Cleaning</span>
+        </span>
+        <span class="text-[9px] uppercase tracking-widest text-teal-600 font-extrabold -mt-1">Cleaning Services</span>
+      </div>
+    </a>
+
+    <!-- Desktop Navigation Links -->
+    <nav class="hidden lg:flex items-center space-x-7 text-xs font-bold text-slate-700">
+      <a href="index.html" class="hover:text-teal-600 transition py-1">Home</a>
+      <a href="about.html" class="hover:text-teal-600 transition py-1">About Us</a>
+      
+      <!-- Services Dropdown Wrapper -->
+      <div class="relative group py-1">
+        <button class="hover:text-teal-600 transition flex items-center gap-1 py-1 focus:outline-none">
+          Services 
+          <svg class="w-3.5 h-3.5 text-teal-600 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+        </button>
+        <div class="absolute top-full left-1/2 transform -translate-x-1/2 pt-2 w-[480px] opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+          <div class="bg-white rounded-2xl shadow-xl border border-teal-100 p-5 grid grid-cols-2 gap-4">
+            <div>
+              <div class="flex items-center space-x-2 mb-2 pb-1 border-b border-teal-50">
+                <h4 class="font-extrabold text-xs text-teal-900 uppercase tracking-wider">Residential</h4>
+              </div>
+              <ul class="space-y-1.5 text-xs text-slate-600 font-medium">
+                <li><a href="index.html#services" class="hover:text-teal-600 transition block">• Regular Cleaning</a></li>
+                <li><a href="index.html#services" class="hover:text-teal-600 transition block">• Deep Cleaning</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="flex items-center space-x-2 mb-2 pb-1 border-b border-teal-50">
+                <h4 class="font-extrabold text-xs text-teal-900 uppercase tracking-wider">Commercial</h4>
+              </div>
+              <ul class="space-y-1.5 text-xs text-slate-600 font-medium">
+                <li><a href="index.html#services" class="hover:text-teal-600 transition block">• Office Cleaning</a></li>
+                <li><a href="index.html#services" class="hover:text-teal-600 transition block">• Retail Cleaning</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="pricing.html" class="text-teal-600 nav-link-active hover:text-teal-700 transition py-1">Pricing</a>
+      <a href="reviews.html" class="hover:text-teal-600 transition py-1">Reviews</a>
+      <a href="contact.html" class="hover:text-teal-600 transition py-1">Contact</a>
+    </nav>
+
+    <!-- Header Actions -->
+    <div class="hidden sm:flex items-center space-x-4">
+      <a href="tel:6476713131" class="text-xs font-extrabold text-slate-700 hover:text-teal-600 transition flex items-center">
+        📞 (647) 671-3131
+      </a>
+      <a href="contact.html" class="bg-teal-600 text-white px-5 py-2.5 rounded-full text-xs font-extrabold hover:bg-teal-700 transition shadow-md">
+        Get a Free Quote
+      </a>
+    </div>
+
+    <button id="mobile-menu-btn" class="lg:hidden text-slate-700 hover:text-teal-600 p-2">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+    </button>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section class="pt-32 pb-12 md:pt-40 md:pb-16 px-4 sm:px-8 bg-gradient-to-b from-teal-50/60 to-white text-center relative overflow-hidden">
+  
+  <div class="max-w-4xl mx-auto space-y-4 relative">
+    <span class="text-xs font-black tracking-widest text-teal-600 uppercase">SIMPLE. HONEST. TRANSPARENT.</span>
+    <h1 class="text-4xl sm:text-5xl font-black text-slate-900 tracking-tight">
+      Pricing That's <span class="text-teal-600">Fair & Clear</span>
+    </h1>
+    <p class="text-slate-600 text-sm font-medium max-w-lg mx-auto">
+      Clear pricing. No hidden fees. Just high-quality cleaning.
+    </p>
+
+    <!-- Line Art Sparkle Vector -->
+    <div class="absolute right-10 top-0 text-teal-500 opacity-50 doodle-sparkle hidden sm:block">
+      <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+    </div>
+
+    <!-- Toggle Buttons -->
+    <div class="pt-6 inline-flex bg-teal-50/80 p-1.5 rounded-full border border-teal-200 shadow-sm">
+      <button id="btn-residential" class="px-6 py-2.5 rounded-full text-xs font-bold bg-teal-600 text-white shadow-md transition">
+        Residential Cleaning
+      </button>
+      <button id="btn-commercial" class="px-6 py-2.5 rounded-full text-xs font-bold text-teal-800 bg-transparent hover:bg-teal-100 transition">
+        Commercial Cleaning
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING CARDS SECTION -->
+<section class="py-12 px-4 sm:px-8 bg-white">
+  <div class="max-w-7xl mx-auto">
+    
+    <!-- Residential Pricing Grid -->
+    <div id="pricing-residential" class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+      
+      <!-- Standard Plan -->
+      <div class="p-8 rounded-3xl bg-white border border-teal-100 shadow-lg flex flex-col justify-between hover-card-teal relative">
+        <div class="space-y-6">
+          <div class="w-12 h-12 rounded-2xl bg-teal-50 text-teal-600 flex items-center justify-center">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+          </div>
+          <div>
+            <h3 class="text-xl font-extrabold text-slate-900 uppercase tracking-wide">Standard</h3>
+            <p class="text-xs text-slate-500 font-medium mt-1">Perfect for regular maintenance and a consistently clean home.</p>
+          </div>
+          <div>
+            <span class="text-xs font-extrabold text-slate-400 uppercase">From</span>
+            <div class="text-4xl font-black text-teal-700">$120 <span class="text-xs font-bold text-slate-500">/visit</span></div>
+          </div>
+          <ul class="space-y-3 pt-2 text-xs font-semibold text-slate-700">
+            <li class="flex items-center gap-2">
+              <span class="text-teal-600">✓</span> Dusting & Surface Cleaning
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="text-teal-600">✓</span> Vacuuming & Mopping
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="text-teal-600">✓</span> Kitchen & Bathroom Cleaning
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="text-teal-600">✓</span> Trash Removal
+            </li>
+          </ul>
+        </div>
+        <a href="contact.html" class="mt-8 w-full bg-teal-600 text-white font-extrabold text-xs py-3.5 rounded-2xl text-center hover:bg-teal-700 transition shadow-md">
+          Book Now
+        </a>
+      </div>
+
+      <!-- Deep Clean Plan (MOST POPULAR) -->
+      <div class="p-8 rounded-3xl bg-teal-50/50 border-2 border-teal-500 shadow-2xl flex flex-col justify-between hover-card-teal relative scale-[1.03]">
+        
+        <!-- Most Popular Badge -->
+        <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-teal-700 text-white text-[10px] font-black uppercase tracking-widest px-4 py-1.5 rounded-full shadow-md flex items-center gap-1">
+          <span>✨ Most Popular</span>
+        </div>
+
+        <div class="space-y-6">
+          <div class="w-12 h-12 rounded-2xl bg-teal-100 text-teal-700 flex items-center justify-center">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+          </div>
+          <div>
+            <h3 class="text-xl font-extrabold text-teal-900 uppercase tracking-wide">Deep Clean</h3>
+            <p class="text-xs text-slate-600 font-medium mt-1">A detailed, thorough clean for a healthier and happier home.</p>
+          </div>
+          <div>
+            <span class="text-xs font-extrabold text-slate-400 uppercase">From</span>
+            <div class="text-4xl font-black text-teal-700">$220 <span class="text-xs font-bold text-slate-500">/visit</span></div>
+          </div>
+          <ul class="space-y-3 pt-2 text-xs font-semibold text-slate-700">
+            <li class="flex items-center gap-2">
+              <span class="text-teal-600">✓</span> Everything in Standard
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="text-teal-600">✓</span> Inside Appliances
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="text-teal-600">✓</span> Baseboards & Doors
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="text-teal-600">✓</span> Detailed Bathroom Cleaning
+            </li>
+          </ul>
+        </div>
+        <a href="contact.html" class="mt-8 w-full bg-teal-700 text-white font-extrabold text-xs py-3.5 rounded-2xl text-center hover:bg-teal-800 transition shadow-lg">
+          Book Now
+        </a>
+      </div>
+
+      <!-- Move-In / Out Plan -->
+      <div class="p-8 rounded-3xl bg-white border border-teal-100 shadow-lg flex flex-col justify-between hover-card-teal relative">
+        <div class="space-y-6">
+          <div class="w-12 h-12 rounded-2xl bg-teal-50 text-teal-600 flex items-center justify-center">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path></svg>
+          </div>
+          <div>
+            <h3 class="text-xl font-extrabold text-slate-900 uppercase tracking-wide">Move-In / Out</h3>
+            <p class="text-xs text-slate-500 font-medium mt-1">Perfect for moving in or out with a stress-free clean.</p>
+          </div>
+          <div>
+            <span class="text-xs font-extrabold text-slate-400 uppercase">From</span>
+            <div class="text-4xl font-black text-teal-700">$250 <span class="text-xs font-bold text-slate-500">/visit</span></div>
+          </div>
+          <ul class="space-y-3 pt-2 text-xs font-semibold text-slate-700">
+            <li class="flex items-center gap-2">
+              <span class="text-teal-600">✓</span> Everything in Deep Clean
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="text-teal-600">✓</span> Inside Cabinets & Drawers
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="text-teal-600">✓</span> Window Sills & Tracks
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="text-teal-600">✓</span> Final Touches
+            </li>
+          </ul>
+        </div>
+        <a href="contact.html" class="mt-8 w-full bg-teal-600 text-white font-extrabold text-xs py-3.5 rounded-2xl text-center hover:bg-teal-700 transition shadow-md">
+          Book Now
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Commercial Pricing (Initially Hidden) -->
+    <div id="pricing-commercial" class="hidden grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch max-w-4xl mx-auto">
+      <div class="p-8 rounded-3xl bg-white border border-teal-100 shadow-lg flex flex-col justify-between hover-card-teal">
+        <div class="space-y-6">
+          <h3 class="text-xl font-extrabold text-slate-900">Office Maintenance</h3>
+          <p class="text-xs text-slate-500">Daily or weekly office cleaning for commercial spaces.</p>
+          <div class="text-3xl font-black text-teal-700">Custom Quote</div>
+          <ul class="space-y-2 text-xs font-semibold text-slate-700">
+            <li>✓ Desk & Workstation Sanitation</li>
+            <li>✓ Trash & Recycling Management</li>
+            <li>✓ Restroom Disinfection</li>
+          </ul>
+        </div>
+        <a href="contact.html" class="mt-8 bg-teal-600 text-white font-bold text-xs py-3.5 rounded-2xl text-center">Get Custom Quote</a>
+      </div>
+      <div class="p-8 rounded-3xl bg-white border border-teal-100 shadow-lg flex flex-col justify-between hover-card-teal">
+        <div class="space-y-6">
+          <h3 class="text-xl font-extrabold text-slate-900">Retail & Post-Construction</h3>
+          <p class="text-xs text-slate-500">Heavy-duty commercial cleaning tailored to high-traffic areas.</p>
+          <div class="text-3xl font-black text-teal-700">Custom Quote</div>
+          <ul class="space-y-2 text-xs font-semibold text-slate-700">
+            <li>✓ Floor Scrubbing & Polishing</li>
+            <li>✓ Window & Glass Cleaning</li>
+            <li>✓ Detailed Debris Cleanup</li>
+          </ul>
+        </div>
+        <a href="contact.html" class="mt-8 bg-teal-600 text-white font-bold text-xs py-3.5 rounded-2xl text-center">Get Custom Quote</a>
+      </div>
+    </div>
+
+    <!-- ADD-ON SERVICES ROW -->
+    <div class="mt-16 pt-12 border-t border-teal-100">
+      <div class="text-center mb-8">
+        <span class="text-xs font-black tracking-widest text-teal-600 uppercase">ADD-ON SERVICES</span>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
+        <div class="p-4 rounded-2xl bg-teal-50/50 border border-teal-100 flex items-center justify-between text-xs font-bold text-slate-700">
+          <span>Inside Fridge</span>
+          <span class="text-teal-700 font-extrabold">$30</span>
+        </div>
+        <div class="p-4 rounded-2xl bg-teal-50/50 border border-teal-100 flex items-center justify-between text-xs font-bold text-slate-700">
+          <span>Inside Oven</span>
+          <span class="text-teal-700 font-extrabold">$30</span>
+        </div>
+        <div class="p-4 rounded-2xl bg-teal-50/50 border border-teal-100 flex items-center justify-between text-xs font-bold text-slate-700">
+          <span>Laundry Wash & Fold</span>
+          <span class="text-teal-700 font-extrabold">$35 <span class="text-[9px] font-normal text-slate-500">/load</span></span>
+        </div>
+        <div class="p-4 rounded-2xl bg-teal-50/50 border border-teal-100 flex items-center justify-between text-xs font-bold text-slate-700">
+          <span>Window Cleaning</span>
+          <span class="text-teal-700 font-extrabold">$30 <span class="text-[9px] font-normal text-slate-500">/window</span></span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- NEED A CUSTOM PLAN? BANNER -->
+<section class="py-12 px-4 sm:px-8 bg-white">
+  <div class="max-w-7xl mx-auto rounded-3xl bg-teal-50 border border-teal-200 p-8 sm:p-12 flex flex-col md:flex-row items-center justify-between gap-8 relative overflow-hidden">
+    
+    <div class="space-y-4 max-w-lg">
+      <h3 class="text-2xl font-black text-slate-900">Need a Custom Plan?</h3>
+      <p class="text-xs text-slate-600 font-medium">We'll create a cleaning plan that fits your needs and budget.</p>
+      <ul class="space-y-2 text-xs font-semibold text-slate-700">
+        <li class="flex items-center gap-2"><span class="text-teal-600">✓</span> One-time, weekly, bi-weekly or monthly</li>
+        <li class="flex items-center gap-2"><span class="text-teal-600">✓</span> Flexible scheduling</li>
+        <li class="flex items-center gap-2"><span class="text-teal-600">✓</span> Customized for your space</li>
+      </ul>
+      <div class="pt-2">
+        <a href="contact.html" class="bg-teal-600 hover:bg-teal-700 text-white font-extrabold text-xs px-6 py-3 rounded-full shadow-md inline-block">
+          Let's Talk!
+        </a>
+      </div>
+    </div>
+
+    <!-- Line Art Swirl Accent -->
+    <svg class="w-32 h-32 text-teal-400 opacity-40 doodle-float hidden md:block" fill="none" stroke="currentColor" viewBox="0 0 100 100">
+      <path d="M10 50 Q 50 10 90 50 T 10 50" stroke="currentColor" stroke-width="2" fill="none"/>
+    </svg>
+  </div>
+</section>
+
+<!-- WHY OUR PRICING MAKES SENSE -->
+<section class="py-16 px-4 sm:px-8 bg-white">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="text-xs font-black tracking-widest text-teal-600 uppercase">WHY OUR PRICING MAKES SENSE</span>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+      <div class="space-y-2">
+        <div class="w-10 h-10 mx-auto rounded-full bg-teal-50 text-teal-600 flex items-center justify-center font-bold">1</div>
+        <h4 class="text-xs font-extrabold text-slate-900">Upfront & Transparent</h4>
+      </div>
+      <div class="space-y-2">
+        <div class="w-10 h-10 mx-auto rounded-full bg-teal-50 text-teal-600 flex items-center justify-center font-bold">2</div>
+        <h4 class="text-xs font-extrabold text-slate-900">No Hidden Fees</h4>
+      </div>
+      <div class="space-y-2">
+        <div class="w-10 h-10 mx-auto rounded-full bg-teal-50 text-teal-600 flex items-center justify-center font-bold">3</div>
+        <h4 class="text-xs font-extrabold text-slate-900">High-Quality Service</h4>
+      </div>
+      <div class="space-y-2">
+        <div class="w-10 h-10 mx-auto rounded-full bg-teal-50 text-teal-600 flex items-center justify-center font-bold">4</div>
+        <h4 class="text-xs font-extrabold text-slate-900">Satisfaction Guaranteed</h4>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-teal-950 text-teal-100 pt-16 pb-12 px-4 sm:px-8 border-t border-teal-900">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
+    <div class="space-y-4">
+      <span class="text-2xl font-black text-white font-serif">G&E</span>
+      <p class="text-xs text-teal-300 font-medium">Clean spaces. Better life.</p>
+    </div>
+    <div class="space-y-3">
+      <h4 class="text-xs font-black text-white uppercase tracking-wider">Quick Links</h4>
+      <ul class="space-y-2 text-xs text-teal-300 font-medium">
+        <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+        <li><a href="about.html" class="hover:text-white transition">About Us</a></li>
+        <li><a href="pricing.html" class="hover:text-white transition">Pricing</a></li>
+        <li><a href="reviews.html" class="hover:text-white transition">Reviews</a></li>
+        <li><a href="contact.html" class="hover:text-white transition">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="space-y-3">
+      <h4 class="text-xs font-black text-white uppercase tracking-wider">Our Services</h4>
+      <ul class="space-y-2 text-xs text-teal-300 font-medium">
+        <li><a href="index.html#services" class="hover:text-white transition">Residential Cleaning</a></li>
+        <li><a href="index.html#services" class="hover:text-white transition">Commercial Cleaning</a></li>
+      </ul>
+    </div>
+    <div class="space-y-3">
+      <h4 class="text-xs font-black text-white uppercase tracking-wider">Contact Us</h4>
+      <ul class="space-y-2 text-xs text-teal-300 font-medium">
+        <li>📞 (647) 671-3131</li>
+        <li>✉️ info@gecleaningservices.ca</li>
+      </ul>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto mt-12 pt-6 border-t border-teal-900/60 text-center text-[11px] text-teal-400">
+    © 2026 G&E Cleaning Services. All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>
