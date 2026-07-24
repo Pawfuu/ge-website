@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | G&E Cleaning Services</title>
+    <meta name="description" content="Learn about G&E Cleaning Services. Our mission, our dedicated team, and our commitment to clean, healthy environments in Toronto.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="web.js" defer></script>
+</head>
+<body class="font-sans antialiased text-slate-800 bg-[#FCFEFE]">
+    
+<!-- Full-Width White Navbar with Updated Logo & Spacing -->
+<header id="main-header" class="w-full bg-white border-b border-slate-100 sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between">
+    
+    <!-- Left: Updated Logo Format -->
+    <a href="homepage.html" class="flex flex-col py-4 shrink-0">
+      <span class="text-4xl md:text-[42px] font-extrabold text-[#40918E] tracking-tight leading-none mb-1">G&E</span>
+      <span class="text-[#11233D] text-[9.5px] font-black uppercase tracking-[0.15em]">Cleaning Services</span>
+    </a>
+
+    <!-- Center: Navigation Links with Adjusted Spacing -->
+    <!-- Added space-x-10 for the wider, breathable gap seen in the reference -->
+    <nav class="hidden lg:flex items-center space-x-8 xl:space-x-10 h-full ml-auto mr-12">
+      
+      <a href="homepage.html" class="relative text-[#11233D] font-bold text-[14px] hover:text-[#40918E] transition-colors py-8 h-full flex items-center group">
+        Home
+        <span class="absolute bottom-0 left-0 w-full h-[3px] bg-[#40918E] rounded-t-sm scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
+      </a>
+      
+      <a href="about.html" class="relative text-[#11233D] font-bold text-[14px] hover:text-[#40918E] transition-colors py-8 h-full flex items-center group">
+        About Us
+        <span class="absolute bottom-0 left-0 w-full h-[3px] bg-[#40918E] rounded-t-sm scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
+      </a>
+
+      <!-- SERVICES MEGA MENU (Hover Trigger) -->
+      <div class="relative group h-full flex items-center">
+        <button class="relative text-[#11233D] font-bold text-[14px] group-hover:text-[#40918E] transition-colors py-8 h-full flex items-center gap-1.5 focus:outline-none">
+          Services
+          <svg class="w-4 h-4 transition-transform duration-300 group-hover:-scale-y-100 text-slate-400 group-hover:text-[#40918E]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"></path>
+          </svg>
+          <span class="absolute bottom-0 left-0 w-full h-[3px] bg-[#40918E] rounded-t-sm scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
+        </button>
+
+        <!-- Mega Menu Dropdown Panel -->
+        <div class="absolute top-[100%] left-1/2 transform -translate-x-1/2 w-[900px] max-w-[90vw] bg-white rounded-2xl shadow-[0_20px_50px_-12px_rgba(0,0,0,0.15)] border border-slate-100 opacity-0 invisible translate-y-4 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-50 overflow-hidden">
+          <div class="p-8 grid grid-cols-4 gap-6">
+            
+            <!-- Column 1: Residential -->
+            <div class="flex flex-col">
+              <div class="flex items-start gap-3 mb-4">
+                <div class="w-10 h-10 rounded-xl bg-teal-50 flex items-center justify-center text-[#40918E] shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 0h6"></path></svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-slate-900 text-[13px] leading-tight">Residential Cleaning</h4>
+                  <p class="text-[11px] text-slate-500 mt-1 leading-snug">Keep your home fresh, clean, and comfortable.</p>
+                </div>
+              </div>
+              <ul class="space-y-2.5 text-[12px] text-slate-600 font-medium mb-5 pl-1 flex-grow">
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Regular Cleaning</a></li>
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Deep Cleaning</a></li>
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Move-in / Move-out</a></li>
+              </ul>
+            </div>
+
+            <!-- Column 2: Commercial -->
+            <div class="flex flex-col border-l border-slate-100 pl-6">
+              <div class="flex items-start gap-3 mb-4">
+                <div class="w-10 h-10 rounded-xl bg-teal-50 flex items-center justify-center text-[#40918E] shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-slate-900 text-[13px] leading-tight">Commercial Cleaning</h4>
+                  <p class="text-[11px] text-slate-500 mt-1 leading-snug">Clean workspaces for a productive environment.</p>
+                </div>
+              </div>
+              <ul class="space-y-2.5 text-[12px] text-slate-600 font-medium mb-5 pl-1 flex-grow">
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Office Cleaning</a></li>
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Retail Cleaning</a></li>
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Industrial Cleaning</a></li>
+              </ul>
+            </div>
+
+            <!-- Column 3: Specialized -->
+            <div class="flex flex-col border-l border-slate-100 pl-6">
+              <div class="flex items-start gap-3 mb-4">
+                <div class="w-10 h-10 rounded-xl bg-teal-50 flex items-center justify-center text-[#40918E] shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-slate-900 text-[13px] leading-tight">Specialized Cleaning</h4>
+                  <p class="text-[11px] text-slate-500 mt-1 leading-snug">Targeted cleaning for every unique need.</p>
+                </div>
+              </div>
+              <ul class="space-y-2.5 text-[12px] text-slate-600 font-medium mb-5 pl-1 flex-grow">
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Carpet Cleaning</a></li>
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Post Construction</a></li>
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Window Cleaning</a></li>
+              </ul>
+            </div>
+
+            <!-- Column 4: Add-on Services -->
+            <div class="flex flex-col border-l border-slate-100 pl-6">
+              <div class="flex items-start gap-3 mb-4">
+                <div class="w-10 h-10 rounded-xl bg-teal-50 flex items-center justify-center text-[#40918E] shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-slate-900 text-[13px] leading-tight">Add-on Services</h4>
+                  <p class="text-[11px] text-slate-500 mt-1 leading-snug">Enhance your clean with our add-ons.</p>
+                </div>
+              </div>
+              <ul class="space-y-2.5 text-[12px] text-slate-600 font-medium mb-5 pl-1 flex-grow">
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Laundry & Folding</a></li>
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Organizing Services</a></li>
+                <li><a href="#services" class="hover:text-[#40918E] transition flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#40918E]/40"></span> Inside Fridge Cleaning</a></li>
+              </ul>
+            </div>
+
+          </div>
+
+          <!-- Bottom Banner (Inside Dropdown) -->
+          <div class="bg-slate-50 mx-4 mb-4 p-4 rounded-xl flex items-center justify-between border border-slate-100">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-white rounded-lg shadow-sm flex items-center justify-center border border-slate-200 text-[#40918E]">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+              </div>
+              <div>
+                <h4 class="font-bold text-[#11233D] text-[14px]">Not sure what you need?</h4>
+                <p class="text-[12px] text-slate-500 mt-0.5">We'll help you find the perfect cleaning plan.</p>
+              </div>
+            </div>
+            <a href="contact.html" class="bg-[#40918E] text-white px-5 py-2.5 rounded-lg text-[13px] font-bold hover:bg-[#337a77] transition shadow-md flex items-center gap-1.5">
+              Get a Free Consultation
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <a href="reviews.html" class="relative text-[#11233D] font-bold text-[14px] hover:text-[#40918E] transition-colors py-8 h-full flex items-center group">
+        Reviews
+        <span class="absolute bottom-0 left-0 w-full h-[3px] bg-[#40918E] rounded-t-sm scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
+      </a>
+
+      <!-- Highlighted Pricing Link mapping to the image -->
+      <a href="pricing.html" class="relative text-[#11233D] font-bold text-[14px] hover:text-[#40918E] transition-colors py-8 h-full flex items-center group">
+        Pricing
+        <span class="absolute bottom-0 left-0 w-full h-[3px] bg-[#40918E] rounded-t-sm scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
+      </a>
+      
+      <a href="contact.html" class="relative text-[#11233D] font-bold text-[14px] hover:text-[#40918E] transition-colors py-8 h-full flex items-center group">
+        Contact
+        <span class="absolute bottom-0 left-0 w-full h-[3px] bg-[#40918E] rounded-t-sm scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
+      </a>
+    </nav>
+
+    <!-- Right: Call to Action -->
+    <div class="hidden lg:flex items-center shrink-0 py-4">
+      <a href="contact.html" class="bg-[#40918E] text-white px-7 py-3 rounded-lg text-[14px] font-bold hover:bg-[#337a77] transition shadow-sm hover:shadow-md transform hover:-translate-y-0.5">
+        Get a Free Quote
+      </a>
+    </div>
+
+    <!-- Mobile Hamburger Menu Button -->
+    <button id="mobile-menu-btn" class="lg:hidden text-[#11233D] hover:text-[#40918E] p-2 focus:outline-none">
+      <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+      </svg>
+    </button>
+
+  </div>
+</header>
+
+</body>
+</html>
