@@ -17,7 +17,7 @@
   <div class="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between">
     
     <!-- Left: Updated Logo Format -->
-    <a href="homepage.html" class="flex flex-col py-4 shrink-0">
+    <a href="index.html" class="flex flex-col py-4 shrink-0">
       <span class="text-4xl md:text-[42px] font-extrabold text-[#40918E] tracking-tight leading-none mb-1">G&E</span>
       <span class="text-[#11233D] text-[9.5px] font-black uppercase tracking-[0.15em]">Cleaning Services</span>
     </a>
@@ -26,7 +26,7 @@
     <!-- Added space-x-10 for the wider, breathable gap seen in the reference -->
     <nav class="hidden lg:flex items-center space-x-8 xl:space-x-10 h-full ml-auto mr-12">
       
-      <a href="homepage.html" class="relative text-[#11233D] font-bold text-[14px] hover:text-[#40918E] transition-colors py-8 h-full flex items-center group">
+      <a href="index.html" class="relative text-[#11233D] font-bold text-[14px] hover:text-[#40918E] transition-colors py-8 h-full flex items-center group">
         Home
         <span class="absolute bottom-0 left-0 w-full h-[3px] bg-[#40918E] rounded-t-sm scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
       </a>
@@ -283,6 +283,133 @@
     </div>
   </div>
 </section>
+<!-- FAQ SECTION -->
+<section class="py-20 px-6 md:px-12 bg-white relative z-10">
+  <div class="max-w-7xl mx-auto bg-[#F4F9F9] rounded-[2.5rem] lg:rounded-[3rem] p-8 md:p-12 lg:p-12 xl:p-16 flex flex-col lg:flex-row gap-10 lg:gap-8 xl:gap-12 items-center relative overflow-hidden border border-[#EAF4F4]">
+    
+    <!-- Subtle Dotted Background Pattern -->
+    <div class="absolute inset-0 opacity-[0.15]" style="background-image: radial-gradient(#40918E 1.5px, transparent 1.5px); background-size: 24px 24px;"></div>
+
+    <!-- LEFT SIDE: Image + Text Container -->
+    <!-- Added sm:flex-row to ensure the image and text sit side-by-side on larger screens -->
+    <div class="w-full lg:w-7/12 flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-8 md:gap-10 relative z-10">
+      
+      <!-- Illustration / Image -->
+      <div class="w-48 sm:w-5/12 max-w-[240px] shrink-0">
+        <!-- Make sure to use your actual chat bubbles image name here -->
+        <img src="./Images/qna.png" alt="FAQ Bubbles" class="w-full h-auto object-contain drop-shadow-md">
+      </div>
+      
+      <!-- Text Content -->
+      <div class="flex flex-col items-center sm:items-start flex-1">
+        <span class="text-[11px] font-extrabold tracking-[0.15em] text-[#40918E] uppercase mb-3">Questions? We've got answers.</span>
+        
+        <h2 class="text-3xl md:text-[34px] xl:text-[38px] font-black text-[#11233D] leading-[1.15] mb-5 tracking-tight">
+          Frequently<br>Asked Questions
+        </h2>
+        
+        <!-- Divider Line -->
+        <div class="w-14 h-1.5 bg-[#40918E] mb-6 rounded-full"></div>
+        
+        <p class="text-[14px] text-slate-600 font-medium leading-relaxed mb-8 max-w-[260px]">
+          Here are some of the most common questions we get about our cleaning services.
+        </p>
+        
+        <!-- Action Button -->
+        <a href="contact.html" class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full border border-[#40918E] text-[#40918E] font-extrabold text-[13px] hover:bg-[#40918E] hover:text-white transition-colors tracking-wide bg-white shadow-sm hover:shadow-md whitespace-nowrap">
+          Still have questions? Contact Us <span class="text-lg leading-none">→</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE: Accordion Container -->
+    <div class="w-full lg:w-5/12 bg-white rounded-3xl shadow-[0_15px_40px_-10px_rgba(64,145,142,0.12)] border border-[#CDEAE8] p-3 sm:p-5 relative z-10">
+      
+      <!-- Accordion List -->
+      <div class="flex flex-col">
+        
+        <!-- Question 1 -->
+        <div class="group border-b border-slate-100 last:border-0">
+          <button class="w-full flex items-center justify-between py-4 px-3 hover:bg-slate-50 transition-colors rounded-xl focus:outline-none">
+            <div class="flex items-center gap-4">
+              <div class="w-6 h-6 rounded-full bg-[#40918E] text-white flex items-center justify-center shrink-0">
+                <span class="text-[12px] font-extrabold leading-none">?</span>
+              </div>
+              <span class="text-[13px] font-bold text-[#11233D] text-left">What's the difference between Regular and Deep Cleaning?</span>
+            </div>
+            <svg class="w-4 h-4 text-[#40918E] shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="group border-b border-slate-100 last:border-0">
+          <button class="w-full flex items-center justify-between py-4 px-3 hover:bg-slate-50 transition-colors rounded-xl focus:outline-none">
+            <div class="flex items-center gap-4">
+              <div class="w-6 h-6 rounded-full bg-[#40918E] text-white flex items-center justify-center shrink-0">
+                <span class="text-[12px] font-extrabold leading-none">?</span>
+              </div>
+              <span class="text-[13px] font-bold text-[#11233D] text-left">Do I need to provide cleaning supplies or equipment?</span>
+            </div>
+            <svg class="w-4 h-4 text-[#40918E] shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="group border-b border-slate-100 last:border-0">
+          <button class="w-full flex items-center justify-between py-4 px-3 hover:bg-slate-50 transition-colors rounded-xl focus:outline-none">
+            <div class="flex items-center gap-4">
+              <div class="w-6 h-6 rounded-full bg-[#40918E] text-white flex items-center justify-center shrink-0">
+                <span class="text-[12px] font-extrabold leading-none">?</span>
+              </div>
+              <span class="text-[13px] font-bold text-[#11233D] text-left">How long does a deep cleaning take?</span>
+            </div>
+            <svg class="w-4 h-4 text-[#40918E] shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="group border-b border-slate-100 last:border-0">
+          <button class="w-full flex items-center justify-between py-4 px-3 hover:bg-slate-50 transition-colors rounded-xl focus:outline-none">
+            <div class="flex items-center gap-4">
+              <div class="w-6 h-6 rounded-full bg-[#40918E] text-white flex items-center justify-center shrink-0">
+                <span class="text-[12px] font-extrabold leading-none">?</span>
+              </div>
+              <span class="text-[13px] font-bold text-[#11233D] text-left">Can I customize the cleaning checklist?</span>
+            </div>
+            <svg class="w-4 h-4 text-[#40918E] shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="group border-b border-slate-100 last:border-0">
+          <button class="w-full flex items-center justify-between py-4 px-3 hover:bg-slate-50 transition-colors rounded-xl focus:outline-none">
+            <div class="flex items-center gap-4">
+              <div class="w-6 h-6 rounded-full bg-[#40918E] text-white flex items-center justify-center shrink-0">
+                <span class="text-[12px] font-extrabold leading-none">?</span>
+              </div>
+              <span class="text-[13px] font-bold text-[#11233D] text-left">Do you offer one-time or recurring services?</span>
+            </div>
+            <svg class="w-4 h-4 text-[#40918E] shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+        </div>
+
+        <!-- Question 6 -->
+        <div class="group border-b border-slate-100 last:border-0">
+          <button class="w-full flex items-center justify-between py-4 px-3 hover:bg-slate-50 transition-colors rounded-xl focus:outline-none">
+            <div class="flex items-center gap-4">
+              <div class="w-6 h-6 rounded-full bg-[#40918E] text-white flex items-center justify-center shrink-0">
+                <span class="text-[12px] font-extrabold leading-none">?</span>
+              </div>
+              <span class="text-[13px] font-bold text-[#11233D] text-left">Are your cleaning products safe for pets and kids?</span>
+            </div>
+            <svg class="w-4 h-4 text-[#40918E] shrink-0 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
 
 
 <!-- CONNECTED CTA & FOOTER BLOCK -->
@@ -353,7 +480,7 @@
       <div>
         <h4 class="text-[20px] font-bold text-white mb-5">Quick Links</h4>
         <ul class="space-y-3 text-[14px] text-white/80 font-medium">
-          <li><a href="homepage.html" class="hover:text-white transition">Home</a></li>
+          <li><a href="index.html" class="hover:text-white transition">Home</a></li>
           <li><a href="about.html" class="hover:text-white transition">About Us</a></li>
           <li><a href="#services" class="hover:text-white transition">Services</a></li>
           <li><a href="reviews.html" class="hover:text-white transition">Reviews</a></li>
